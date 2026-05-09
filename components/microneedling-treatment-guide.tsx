@@ -20,183 +20,183 @@ interface TreatmentStep {
 const treatmentSteps: TreatmentStep[] = [
   {
     id: 1,
-    title: "Marking the philtral columns",
-    duration: "48s",
+    title: "تحديد أعمدة الميزاب الشفوي",
+    duration: "48 ثانية",
     image: "/images/step 1.png",
     video: "https://player.vimeo.com/video/1155571172?h=7f2b0a4b63&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "With your white pencil and gloved hands, start by tracing the lines of the philtrum to align the center of the face. Then define the tips of the Cupid's bow and connect the contours to the outer corners. Finish with the curve of the lower lip: this precise sequence allows you to lock in a perfectly symmetrical shape before moving on to pigmentation.",
-    benefits: ["Central reference points", "Guaranteed symmetry", "Precise foundation"],
+    description: "بقلمكِ الأبيض ويديكِ المرتديتين للقفازات، ابدئي برسم خطوط الميزاب الشفوي لمحاذاة وسط الوجه. ثم حدّدي طرفَي قوس كيوبيد واربطي الخطوط الخارجية بزاويتَي الفم. اختمي بانحناء الشفة السفلى: هذا التسلسل الدقيق يسمح لكِ بتثبيت شكل متماثل تماماً قبل الانتقال إلى التصبيغ.",
+    benefits: ["نقاط مرجعية مركزية", "تماثل مضمون", "أساس دقيق"],
   },
   {
     id: 2,
-    title: "Tracing Finishes and Cartridge Installation",
-    duration: "25s",
+    title: "إنهاء الرسم وتركيب الخرطوشة",
+    duration: "25 ثانية",
     image: "/images/step 2.png",
     video: "https://player.vimeo.com/video/1155571341?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Once your marking is complete, refine the contours using a micro-brush to guarantee absolute sharpness before piercing. Then proceed to hygienic preparation: unwrap your sterile cartridge without touching the needle, insert it into the dermograph and perform a quarter turn to securely lock it before starting up.",
-    benefits: ["Precise V shape", "Symmetrical curves", "Defined central point"],
+    description: "بمجرّد اكتمال التحديد، نقّحي الخطوط باستخدام فرشاة دقيقة لضمان حدّة مطلقة قبل الوخز. ثم انتقلي إلى التحضير الصحّي: افتحي خرطوشتكِ المعقّمة دون لمس الإبرة، أدخليها في الديرموغراف ولفّيها ربع لفة لتثبيتها بإحكام قبل التشغيل.",
+    benefits: ["شكل V دقيق", "انحناءات متماثلة", "نقطة مركزية محدّدة"],
   },
   {
     id: 3,
-    title: "Pigment Intake",
-    duration: "30s",
+    title: "تحميل الصبغة",
+    duration: "30 ثانية",
     image: "/images/step 3.png",
     video: "https://player.vimeo.com/video/1155576169?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Fill your pigment cup (or ring) with pigment. Turn on the dermograph, then dip the needle tip vertically into the ink. Let the pigment rise naturally into the cartridge reservoir by capillary action, being careful not to hit the bottom of the container to preserve the needle sharpness.",
-    benefits: ["Uniform line", "Precise guide", "Defined contour"],
+    description: "املئي كأس الصبغة (أو الحلقة) بالصبغة. شغّلي الديرموغراف، ثم اغمسي طرف الإبرة عمودياً في الحبر. دعي الصبغة ترتفع طبيعياً إلى خزّان الخرطوشة بفعل الخاصّية الشعرية، مع الحرص على عدم لمس قاع الوعاء للحفاظ على حدّة الإبرة.",
+    benefits: ["خط موحّد", "دليل دقيق", "محيط محدّد"],
   },
   {
     id: 4,
-    title: "Flow Test and First Stroke",
-    duration: "30s",
+    title: "اختبار التدفّق والضربة الأولى",
+    duration: "30 ثانية",
     image: "/images/step 4.jpeg",
     video: "https://player.vimeo.com/video/1155571308?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Before embarking on the complete tracing, always perform a function test on a small section of the contour. Place the needle at 90° and execute a short segment: this allows you to instantly validate that the pigment is implanting properly and that your hand speed is synchronized with the machine speed.",
-    benefits: ["Balanced shape", "Perfect symmetry", "Overall harmony"],
+    description: "قبل الشروع في الرسم الكامل، نفّذي دائماً اختبار أداء على جزء صغير من المحيط. ضعي الإبرة بزاوية 90° ونفّذي مقطعاً قصيراً: هذا يسمح لكِ بالتأكّد فوراً من أن الصبغة تنغرس بشكل صحيح وأن سرعة يدكِ متزامنة مع سرعة الجهاز.",
+    benefits: ["شكل متوازن", "تماثل مثالي", "انسجام عام"],
   },
   {
     id: 5,
-    title: "Upper Contour Tracing",
-    duration: "26s",
+    title: "رسم المحيط العلوي",
+    duration: "26 ثانية",
     image: "/images/step 5.jpeg",
     video: "https://player.vimeo.com/video/1155581409?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Start from the tip of the Cupid's bow and descend toward the corner with extreme slowness. Your gesture must be surgical: do not sweep, but draw a continuous line while maintaining constant depth. It is this regularity that will guarantee a sharp and defined contour on the first attempt, without needing to go over it again.",
-    benefits: ["Symmetry verified", "Correct proportions", "Possible adjustments"],
+    description: "ابدئي من طرف قوس كيوبيد وانزلي نحو الزاوية ببطء شديد. يجب أن تكون حركتكِ جراحية: لا تكنسي، بل ارسمي خطّاً متّصلاً مع الحفاظ على عمق ثابت. هذا الانتظام هو ما يضمن لكِ محيطاً حادّاً ومحدّداً من المحاولة الأولى دون الحاجة إلى المرور عليه مجدّداً.",
+    benefits: ["تماثل مُتحقّق منه", "نسب صحيحة", "تعديلات ممكنة"],
   },
   {
     id: 6,
-    title: "Lower Contour Tracing",
-    duration: "54s",
+    title: "رسم المحيط السفلي",
+    duration: "54 ثانية",
     image: "/images/step 6.png",
     video: "https://player.vimeo.com/video/1155571107?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Trace the curve of the lower lip to finalize the mouth frame. Ensure a smooth connection with the corners while maintaining constant depth throughout the marking. This contour is essential to \"anchor\" the shape and provide the visual fullness effect necessary for a harmonious mouth.",
-    benefits: ["Sterility assured", "Safety guaranteed", "Equipment verified"],
+    description: "ارسمي انحناء الشفة السفلى لإتمام إطار الفم. تأكّدي من اتّصال سلس مع الزوايا مع الحفاظ على عمق ثابت طوال الرسم. هذا المحيط ضروري \"لتثبيت\" الشكل وإعطاء تأثير الامتلاء البصري اللازم لفم متناسق.",
+    benefits: ["تعقيم مضمون", "سلامة مكفولة", "تأكّد من المعدّات"],
   },
   {
     id: 7,
-    title: "Cleaning and Tracing Verification",
-    duration: "9s",
+    title: "التنظيف والتحقّق من الرسم",
+    duration: "9 ثوانٍ",
     image: "/images/step 7.png",
     video: "https://player.vimeo.com/video/1155571277?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Wipe a damp wipe over the entire mouth to remove excess pigment and erase the white construction lines. This cleaning is essential to reveal the actual line of your tattoo and instantly verify the sharpness of your contour before moving on to filling.",
-    benefits: ["Secure fixation", "Stability assured", "Mechanism verified"],
+    description: "مرّري منديلاً مبلّلاً على الفم بأكمله لإزالة الصبغة الزائدة ومحو الخطوط البيضاء التحضيرية. هذا التنظيف ضروري لإظهار الخط الفعلي للوشم والتحقّق فوراً من حدّة المحيط قبل الانتقال إلى التعبئة.",
+    benefits: ["تثبيت آمن", "ثبات مضمون", "آلية مُتحقّق منها"],
   },
   {
     id: 8,
-    title: "Contour Reinforcement and Securing",
-    duration: "9s",
+    title: "تعزيز المحيط وتثبيته",
+    duration: "9 ثوانٍ",
     image: "/images/step 8.png",
     video: "https://player.vimeo.com/video/1155571277?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Go meticulously over your entire tracing to \"lock it in\". This second pass serves to densify the line without widening it: your goal is to secure the contour so it doesn't fade when you begin filling. Maintain the same slowness and same depth to obtain a sharp and indelible border.",
-    benefits: ["Optimal depth", "Adapted technique", "Precise deposit"],
+    description: "مرّي بدقّة على رسمكِ بالكامل \"لتثبيته\". هذا المرور الثاني يهدف إلى تكثيف الخط دون توسيعه: هدفكِ هو تأمين المحيط حتى لا يبهت عند بدء التعبئة. حافظي على نفس البطء ونفس العمق للحصول على حدود حادّة وثابتة.",
+    benefits: ["عمق مثالي", "تقنية ملائمة", "إيداع دقيق"],
   },
   {
     id: 9,
-    title: "Contour Retention Validation",
-    duration: "31s",
+    title: "التحقّق من ثبات المحيط",
+    duration: "31 ثانية",
     image: "/images/step 9.jpeg",
     video: "https://player.vimeo.com/video/1155571195?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Clean the area firmly to evaluate the solidity of your tracing after reinforcement. The pigment must be embedded homogeneously and the line must remain sharp even after wiping with the wipe. This is your \"crash test\": if the line fades or appears dotted, your piercing lacked depth or slowness.",
-    benefits: ["Smooth movement", "Operation verified", "Optimal performance"],
+    description: "نظّفي المنطقة بحزم لتقييم متانة رسمكِ بعد التعزيز. يجب أن تكون الصبغة مغروسة بشكل متجانس وأن يبقى الخط حادّاً حتى بعد المسح بالمنديل. هذا هو \"اختبار التحمّل\": إذا بهت الخط أو ظهر منقّطاً، فإن وخزكِ افتقر إلى العمق أو البطء.",
+    benefits: ["حركة سلسة", "أداء مُتحقّق منه", "كفاءة مثلى"],
   },
   {
     id: 10,
-    title: "Cartridge Change: Transition to Filling",
-    duration: "23s",
+    title: "تغيير الخرطوشة: الانتقال إلى التعبئة",
+    duration: "23 ثانية",
     image: "/images/step 10.jpeg",
     video: "https://player.vimeo.com/video/1155584621?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "With the contour secured, remove the tracing needle (liner) from your device. Sterilely unwrap your new cartridge intended for filling (often a wider configuration). Insert it and lock it firmly: this tool change is imperative to transition from precision work to lip flesh coloring work.",
-    benefits: ["Optimal loading", "Controlled application", "Uniform color"],
+    description: "بعد تأمين المحيط، انزعي إبرة الرسم (لاينر) من جهازكِ. افتحي بشكل معقّم خرطوشتكِ الجديدة المخصّصة للتعبئة (غالباً ما تكون بإعداد أوسع). أدخليها وثبّتيها بإحكام: هذا التغيير في الأداة ضروري للانتقال من العمل الدقيق إلى تلوين لحم الشفاه.",
+    benefits: ["تحميل مثالي", "تطبيق متحكَّم به", "لون موحّد"],
   },
   {
     id: 11,
-    title: "Introduction to the Filling Technique",
-    duration: "1min 20s",
+    title: "مدخل إلى تقنية التعبئة",
+    duration: "دقيقة و20 ثانية",
     image: "/images/step 11.png",
     video: "https://player.vimeo.com/video/1155571152?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Begin filling at the Cupid's bow using a short, regular sweeping motion (often called \"pendulum\"). Gradually saturate the area by overlapping your strokes to avoid gaps, while ensuring you never exceed the border you've traced. Maintain constant pressure to achieve a uniform color from the first pass.",
-    benefits: ["Precise contour", "Continuous line", "Sharp definition"],
+    description: "ابدئي التعبئة عند قوس كيوبيد بحركة كنس قصيرة ومنتظمة (تُسمّى غالباً \"البندول\"). أشبعي المنطقة تدريجياً بتداخل ضرباتكِ لتجنّب الفراغات، مع الحرص على ألّا تتجاوزي أبداً الحدّ الذي رسمتِه. حافظي على ضغط ثابت للحصول على لون موحّد من المرور الأول.",
+    benefits: ["محيط دقيق", "خط متّصل", "تحديد حادّ"],
   },
   {
     id: 12,
-    title: "Upper Lip Filling",
-    duration: "1min 2s",
+    title: "تعبئة الشفة العليا",
+    duration: "دقيقة وثانيتان",
     image: "/images/step 12.png",
     video: "https://player.vimeo.com/video/1155571259?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Begin coloring the upper lip using a pendulum sweeping motion. Work in small progressive sections by overlapping your passes to achieve homogeneous saturation. Maintain firm skin tension and ensure you never exceed your \"barrier\" contour line during back-and-forth movements.",
-    benefits: ["Saturation evaluated", "Color reinforced", "Perfect definition"],
+    description: "ابدئي بتلوين الشفة العليا بحركة كنس بندولية. اعملي في أقسام صغيرة متدرّجة بتداخل المرورات للحصول على إشباع متجانس. حافظي على شدّ قوي للجلد واحرصي على ألّا تتجاوزي أبداً خط المحيط \"الحاجز\" أثناء حركات الذهاب والإياب.",
+    benefits: ["تقييم الإشباع", "تعزيز اللون", "تحديد مثالي"],
   },
   {
     id: 13,
-    title: "Precision Work on the Lip Corners",
-    duration: "39s",
+    title: "العمل الدقيق على زوايا الشفاه",
+    duration: "39 ثانية",
     image: "/images/step 13.png",
     video: "https://player.vimeo.com/video/1155571319?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Reduce your movement to work on the hinge area of the lip corners. Connect the upper and lower lip with short, precise movements towards the inside of the mouth. Be vigilant: the skin here is very thin, you need to saturate the color without traumatizing the fold to avoid any pigment migration.",
-    benefits: ["Sharp contour", "Symmetry validated", "Uniformity verified"],
+    description: "قلّلي حركتكِ للعمل على منطقة المفصل في زوايا الشفاه. اربطي الشفة العليا بالسفلى بحركات قصيرة ودقيقة نحو داخل الفم. كوني يقظة: الجلد هنا رقيق جداً، يجب إشباع اللون دون إيذاء الطية لتجنّب أي هجرة للصبغة.",
+    benefits: ["محيط حادّ", "تماثل مُتحقّق منه", "تحقّق من الانتظام"],
   },
   {
     id: 14,
-    title: "Upper Lip Finalization",
-    duration: "16s",
+    title: "إنهاء الشفة العليا",
+    duration: "16 ثانية",
     image: "/images/step 14.png",
     video: "https://player.vimeo.com/video/1155588298?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Complete the coloring of the upper lip by saturating the body of the lip up to the transition area (wet line). Ensure you slightly overlap your previous areas to avoid color \"holes\" or demarcations. Uniform and smooth saturation at this stage is crucial to guarantee an impeccable healed result.",
-    benefits: ["New cartridge", "Adapted configuration", "Hygiene maintained"],
+    description: "أكملي تلوين الشفة العليا بإشباع جسم الشفة حتى منطقة الانتقال (الخط الرطب). احرصي على تداخل خفيف مع المناطق السابقة لتجنّب \"ثقوب\" اللون أو الفواصل. الإشباع المتجانس والناعم في هذه المرحلة أمر حاسم لضمان نتيجة لا تشوبها شائبة بعد الالتئام.",
+    benefits: ["خرطوشة جديدة", "إعداد ملائم", "الحفاظ على النظافة"],
   },
   {
     id: 15,
-    title: "Lower Lip Filling",
-    duration: "51s",
+    title: "تعبئة الشفة السفلى",
+    duration: "51 ثانية",
     image: "/images/step 15.png",
     video: "https://player.vimeo.com/video/1155571222?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Reproduce the sweeping motion on the lower lip while maintaining perfect skin tension. Since this area is often fleshier, work with regularity to saturate the pigment at the heart of the lip, where light naturally reflects. Ensure the transition with the contour remains imperceptible.",
-    benefits: ["Powdery effect", "Natural appearance", "Pixelized technique"],
+    description: "كرّري حركة الكنس على الشفة السفلى مع الحفاظ على شدّ مثالي للجلد. بما أن هذه المنطقة غالباً ما تكون أكثر امتلاءً، اعملي بانتظام لإشباع الصبغة في قلب الشفة، حيث ينعكس الضوء طبيعياً. تأكّدي من أن الانتقال مع المحيط يبقى غير ملحوظ.",
+    benefits: ["تأثير بودرة", "مظهر طبيعي", "تقنية مُبكسلة"],
   },
   {
     id: 16,
-    title: "Lower Lip Finalization",
-    duration: "32s",
+    title: "إنهاء الشفة السفلى",
+    duration: "32 ثانية",
     image: "/images/step 16.png",
     video: "https://player.vimeo.com/video/1155571237?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Complete the filling by working on the opposite side of the lower lip. Your priority is saturation symmetry: the color must be as dense on the left as on the right. Ensure you perfectly blend the junction at the center so no demarcation is visible once healing is complete.",
-    benefits: ["Homogeneous color", "Uniform saturation", "Constant movement"],
+    description: "أكملي التعبئة بالعمل على الجانب المقابل من الشفة السفلى. أولويتكِ هي تماثل الإشباع: يجب أن يكون اللون كثيفاً على اليسار كما هو على اليمين. تأكّدي من دمج الالتقاء في المنتصف بشكل مثالي حتى لا يبقى أي فاصل مرئي بعد اكتمال الالتئام.",
+    benefits: ["لون متجانس", "إشباع موحّد", "حركة ثابتة"],
   },
   {
     id: 17,
-    title: "The Pigment Mask (The Soak)",
-    duration: "22s",
+    title: "قناع الصبغة (النقع)",
+    duration: "22 ثانية",
     image: "/images/step 17.png",
     video: "https://player.vimeo.com/video/1155571060?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "To conclude the session, apply a generous layer of pure pigment over the entire mouth using a micro-brush. Leave this mask on for a few minutes. Although the tattoo is complete, this step helps saturate the last micro-openings of the skin, soothe the tissues, and prepare the lips for the final \"reveal\" during the ultimate cleaning.",
-    benefits: ["Delicate areas", "Adapted angle", "Sharp result"],
+    description: "لاختتام الجلسة، طبّقي طبقة سخيّة من الصبغة الصافية على الفم بأكمله باستخدام فرشاة دقيقة. اتركي هذا القناع لبضع دقائق. رغم أن الوشم مكتمل، فإن هذه الخطوة تساعد على إشباع آخر الفتحات الدقيقة للجلد، وتهدئة الأنسجة، وتحضير الشفاه لـ\"الكشف\" النهائي أثناء التنظيف الأخير.",
+    benefits: ["مناطق حسّاسة", "زاوية ملائمة", "نتيجة حادّة"],
   },
   {
     id: 18,
-    title: "Occlusion Application",
-    duration: "10s",
+    title: "تطبيق الإغلاق",
+    duration: "10 ثوانٍ",
     image: "/images/step 18.png",
     video: "https://player.vimeo.com/video/1155571133?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Immediately cover the pigment mask with a stretchable plastic film. Smooth the film well to eliminate air bubbles and ensure airtight contact. This occlusion prevents the pigment from drying and promotes its final absorption by the tissues (controlled maceration effect) during the setting time.",
-    benefits: ["Multiple layers", "Depth created", "Color richness"],
+    description: "غطّي قناع الصبغة فوراً بفيلم بلاستيكي قابل للتمدّد. نعّمي الفيلم جيداً لإزالة فقاعات الهواء وضمان تماس محكم. هذا الإغلاق يمنع الصبغة من الجفاف ويعزّز امتصاصها النهائي من قِبل الأنسجة (تأثير النقع المتحكَّم به) أثناء وقت التثبيت.",
+    benefits: ["طبقات متعدّدة", "عمق مُنشأ", "ثراء اللون"],
   },
   {
     id: 19,
-    title: "Final Cleaning and Reveal",
-    duration: "40s",
+    title: "التنظيف النهائي والكشف",
+    duration: "40 ثانية",
     image: "/images/step 19.png",
     video: "https://player.vimeo.com/video/1155571291?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Remove the protective film and proceed with final cleaning to remove all excess pigment left by the mask. This is the \"reveal\" step: wipe without fear to discover the real color and saturation of your work. Finish by applying a touch of soothing balm or gloss to instantly hydrate the lips and enhance the result for photography.",
-    benefits: ["Optimized penetration", "Maximum retention", "Pigment fixation"],
+    description: "انزعي الفيلم الواقي وانتقلي إلى التنظيف النهائي لإزالة كل الصبغة الزائدة التي تركها القناع. هذه هي خطوة \"الكشف\": امسحي دون خوف لاكتشاف اللون الحقيقي وإشباع عملكِ. اختمي بتطبيق لمسة من بلسم مهدّئ أو ملمّع لترطيب الشفاه فوراً وإبراز النتيجة للتصوير.",
+    benefits: ["اختراق محسَّن", "ثبات أقصى", "تثبيت الصبغة"],
   },
   {
     id: 20,
-    title: "Inspection and Final Cleaning",
-    duration: "22s",
+    title: "التفقّد والتنظيف النهائي",
+    duration: "22 ثانية",
     image: "/images/step 20.png",
     video: "https://player.vimeo.com/video/1155590411?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&loop=1&controls=0",
-    description: "Once the excess is removed, use a clean wipe to perfect the cleaning of the mouth contour and surrounding skin. This is the ultimate verification step: the area should be clean, without smudges, ready for the client's discovery and photographic capture.",
-    benefits: ["Color revealed", "Final saturation", "Uniform result"],
+    description: "بعد إزالة الزائد، استخدمي منديلاً نظيفاً لإتقان تنظيف محيط الفم والجلد المحيط. هذه هي خطوة التحقّق النهائية: يجب أن تكون المنطقة نظيفة وخالية من البقع وجاهزة لاكتشاف العميلة والتقاط الصور.",
+    benefits: ["لون مكشوف", "إشباع نهائي", "نتيجة موحّدة"],
   },
 ]
 
@@ -350,16 +350,16 @@ export default function LipBlushTreatmentGuide() {
         transition={{ duration: 0.6, delay: 0.4 }}
         className="text-center"
       >
-        <h2 className="text-3xl md:text-4xl font-bold font-saeada text-blue-900 mb-3">Congratulations!</h2>
+        <h2 className="text-3xl md:text-4xl font-bold font-saeada text-blue-900 mb-3">تهانينا!</h2>
         <p className="text-lg md:text-xl font-quicksand text-blue-800 mb-2">
-          Lip Blush training completed successfully
+          تم إكمال تدريب ليب بلاش بنجاح
         </p>
-        <p className="text-base font-quicksand text-blue-700 mb-4">All steps have been completed</p>
+        <p className="text-base font-quicksand text-blue-700 mb-4">تم إنجاز جميع الخطوات</p>
 
         <div className="bg-white/80 backdrop-blur-sm rounded-xl p-4 mx-4">
-          <p className="text-sm font-quicksand text-gray-600 mb-1">Training carried out with</p>
-          <h3 className="text-xl font-bold font-saeada text-brand-gradient">Professional Lip Blush Guide</h3>
-          <p className="text-xs font-quicksand text-gray-500 mt-1">Certified method • Silicone model</p>
+          <p className="text-sm font-quicksand text-gray-600 mb-1">تدريب أُجري باستخدام</p>
+          <h3 className="text-xl font-bold font-saeada text-brand-gradient">دليل ليب بلاش الاحترافي</h3>
+          <p className="text-xs font-quicksand text-gray-500 mt-1">طريقة معتمدة • دمية سيليكون</p>
         </div>
       </motion.div>
 
@@ -370,16 +370,16 @@ export default function LipBlushTreatmentGuide() {
         className="flex gap-2 md:gap-3 mt-6 flex-wrap justify-center"
       >
         <div className="bg-green-500 text-white px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-bold">
-          20/20 Steps
+          20/20 خطوة
         </div>
         <div className="bg-blue-500 text-white px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-bold">
-          20 Minutes
+          20 دقيقة
         </div>
         <div className="bg-purple-500 text-white px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-bold">
-          Certified
+          معتمد
         </div>
         <div className="bg-pink-500 text-white px-3 py-1 md:px-4 md:py-2 rounded-full text-xs md:text-sm font-bold">
-          Professional
+          احترافي
         </div>
       </motion.div>
 
@@ -393,7 +393,7 @@ export default function LipBlushTreatmentGuide() {
           onClick={handleReset}
           className="bg-green-600 hover:bg-green-700 text-white px-8 py-3 text-lg font-bold rounded-full"
         >
-          Restart
+          إعادة البدء
         </Button>
       </motion.div>
     </motion.div>
@@ -416,7 +416,7 @@ export default function LipBlushTreatmentGuide() {
                 className="bg-white/20 hover:bg-white/30 text-white backdrop-blur-sm border border-white/20 px-4 py-2 rounded-full text-xs md:text-sm font-bold"
               >
                 <ChevronLeft size={20} />
-                Back to guide
+                العودة إلى الدليل
               </Button>
             </div>
 
@@ -429,7 +429,7 @@ export default function LipBlushTreatmentGuide() {
                     allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
                     referrerPolicy="strict-origin-when-cross-origin"
                     style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%" }}
-                    title="microblading_tutorial_for_beginners___e-lumy_digital_beauty_academy (1080p)"
+                    title="درس الميكروبليدنغ للمبتدئات — أكاديمية e-lumy لجمال الرقمي"
                   />
                 </div>
               </div>
@@ -443,16 +443,16 @@ export default function LipBlushTreatmentGuide() {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-3 sm:gap-0">
             <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
               <h1 className="text-xl sm:text-2xl font-bold font-saeada text-gray-800">
-                Lip Blush Training
+                تدريب ليب بلاش
               </h1>
               <div className="flex flex-wrap gap-2 text-sm font-quicksand text-gray-600">
-                <span>Practice on silicone model</span>
+                <span>التدريب على دمية سيليكون</span>
                 <span className="hidden sm:inline">•</span>
-                <span>20 essential steps</span>
+                <span>20 خطوة أساسية</span>
                 <span className="hidden sm:inline">•</span>
-                <span>Professional technique</span>
+                <span>تقنية احترافية</span>
                 <span className="hidden sm:inline">•</span>
-                <span>Dermograph required</span>
+                <span>الديرموغراف مطلوب</span>
               </div>
             </div>
             <div className="flex items-center gap-3 sm:gap-4">
@@ -461,7 +461,7 @@ export default function LipBlushTreatmentGuide() {
               </span>
               <div className="flex items-center gap-2 bg-gray-100 px-3 py-1 sm:px-4 sm:py-2 rounded-full">
                 <Clock size={14} className="sm:w-4 sm:h-4" />
-                <span className="text-sm sm:text-base font-semibold font-quicksand text-gray-700">20min</span>
+                <span className="text-sm sm:text-base font-semibold font-quicksand text-gray-700">20 دقيقة</span>
               </div>
             </div>
           </div>
@@ -477,10 +477,10 @@ export default function LipBlushTreatmentGuide() {
                 </div>
                 <div className="ml-3">
                   <p className="text-sm font-medium text-amber-800">
-                    <strong>Silicone model with lips required</strong> - To be purchased separately
+                    <strong>دمية سيليكون بشفاه مطلوبة</strong> - تُشترى بشكل منفصل
                   </p>
                   <p className="text-xs text-amber-700 mt-1">
-                    This lip blush training requires a silicone model with lip area for practice before working on real clients.
+                    يتطلّب تدريب ليب بلاش هذا دمية سيليكون تحتوي على منطقة الشفاه للتدرّب قبل العمل على عميلات حقيقيات.
                   </p>
                 </div>
               </div>
@@ -491,7 +491,7 @@ export default function LipBlushTreatmentGuide() {
         {/* Progress Bar Section */}
         <div className="mt-4">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-sm font-quicksand text-gray-600">Lip Blush training progress</span>
+            <span className="text-sm font-quicksand text-gray-600">تقدّم تدريب ليب بلاش</span>
             <span className="text-sm font-bold font-quicksand text-gray-800">
               {Math.round(((currentStep + 1) / treatmentSteps.length) * 100)}%
             </span>
@@ -522,7 +522,7 @@ export default function LipBlushTreatmentGuide() {
               </Button>
 
               <span className="text-sm font-semibold font-saeada text-gray-700 px-2 hidden sm:block">
-                Step {currentStep + 1} of {treatmentSteps.length}
+                الخطوة {currentStep + 1} من {treatmentSteps.length}
               </span>
 
               <Button
@@ -610,7 +610,7 @@ export default function LipBlushTreatmentGuide() {
               >
                 <Image
                   src={currentStepData.illustration}
-                  alt={`${currentStepData.title} illustration`}
+                  alt={`رسم توضيحي لـ ${currentStepData.title}`}
                   fill
                   style={{ objectFit: "contain" }}
                   className="hover:scale-105 transition-transform duration-300"
@@ -671,7 +671,7 @@ export default function LipBlushTreatmentGuide() {
                       <div className="loading-spinner absolute inset-0 flex items-center justify-center bg-gradient-to-br from-blue-50 to-violet-50">
                         <Image
                           src="/loading-spinner.png"
-                          alt="Loading..."
+                          alt="جارٍ التحميل..."
                           width={50}
                           height={50}
                           className="animate-spin"

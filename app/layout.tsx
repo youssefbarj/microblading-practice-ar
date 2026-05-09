@@ -1,14 +1,14 @@
 import type React from "react"
 import Script from "next/script"
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
+import { Tajawal } from "next/font/google"
 import "./globals.css"
 
-const inter = Inter({ subsets: ["latin"] })
+const tajawal = Tajawal({ subsets: ["arabic"], weight: ["400", "500", "700", "800"], display: "swap" })
 
 export const metadata: Metadata = {
-  title: "Microneedling Interactive Guide",
-  description: "Interactive guide to microneedling process and benefits",
+  title: "ميكروبليدنغ — التدريب العملي",
+  description: "دليل تفاعلي للتدريب العملي على الميكروبليدنغ",
     generator: 'v0.app'
 }
 
@@ -18,7 +18,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="ar" dir="rtl">
       <head>
         {process.env.NODE_ENV === "development" && (
           <Script
@@ -27,12 +27,8 @@ export default function RootLayout({
             strategy="beforeInteractive"
           />
         )}
-        <link
-          href="https://fonts.googleapis.com/css2?family=LT+Saeada:wght@400;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet"
-        />
       </head>
-      <body className={inter.className}>{children}</body>
+      <body className={tajawal.className}>{children}</body>
     </html>
   )
 }

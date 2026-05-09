@@ -165,77 +165,77 @@ const InfoCard = ({ title, content, bgColor }: { title: string; content: string;
 export default function MicroneedlingFlowchart() {
   return (
     <div className="w-full max-w-4xl">
-      <Step title="MECHANICAL ACTION" subtitle="Micro-perforations of the epidermis and dermis" colorScheme="primary">
+      <Step title="الفعل الميكانيكي" subtitle="ثقوب دقيقة في البشرة والأدمة" colorScheme="primary">
         <div className="grid md:grid-cols-2 gap-6">
           <InfoCard
-            title="The process"
-            content="Creation of micro-channels in the skin using fine needles"
+            title="العملية"
+            content="إنشاء قنوات دقيقة في البشرة باستخدام إبر رفيعة"
             bgColor="#BFE4E4"
           />
-          <InfoCard title="Depth" content="Variable depending on the treated area (0.5mm to 2.5mm)" bgColor="#A7C7E7" />
+          <InfoCard title="العمق" content="يتغير حسب المنطقة المعالجة (من 0.5 ملم إلى 2.5 ملم)" bgColor="#A7C7E7" />
         </div>
       </Step>
 
-      <Step title="SKIN REACTION (SELF-REPAIR)" colorScheme="secondary">
+      <Step title="تفاعل البشرة (الإصلاح الذاتي)" colorScheme="secondary">
         <div className="grid md:grid-cols-2 gap-6">
           <InfoCard
-            title="Stimulation of collagen and elastin"
-            content="Triggers natural production of collagen and elastin to repair micro-lesions"
+            title="تحفيز الكولاجين والإيلاستين"
+            content="يُحفّز الإنتاج الطبيعي للكولاجين والإيلاستين لإصلاح الإصابات الدقيقة"
             bgColor="#F9D2D9"
           />
           <InfoCard
-            title="Activation of cellular renewal"
-            content="Accelerates the skin regeneration process for better texture"
+            title="تنشيط التجدّد الخلوي"
+            content="يُسرّع عملية تجدّد البشرة للحصول على ملمس أفضل"
             bgColor="#FFA4B6"
           />
         </div>
       </Step>
 
-      <Step title="ACTIVE INGREDIENT ABSORPTION (SERUM)" colorScheme="tertiary">
+      <Step title="امتصاص المكونات النشطة (السيروم)" colorScheme="tertiary">
         <div className="grid md:grid-cols-2 gap-6">
           <InfoCard
-            title="Deep penetration of skin-appropriate serum"
-            content="Micro-channels allow up to 80% more efficient absorption of active ingredients"
+            title="اختراق عميق للسيروم المناسب للبشرة"
+            content="تسمح القنوات الدقيقة بامتصاص المكونات النشطة بكفاءة أعلى تصل إلى 80%"
             bgColor="#C3B1E1"
           />
           <InfoCard
-            title="Targeted actions according to need"
-            content="Specific serums for acne, spots, hydration, etc."
+            title="إجراءات مستهدفة حسب الحاجة"
+            content="سيرومات مخصّصة لحبّ الشباب والبقع والترطيب وغير ذلك"
             bgColor="#F9D2D9"
           />
         </div>
       </Step>
 
-      <Step title="PROGRESSIVE RESULTS" colorScheme="quaternary">
+      <Step title="نتائج تدريجية" colorScheme="quaternary">
         <div className="grid md:grid-cols-2 gap-6">
           <InfoCard
-            title="Brighter and more even complexion"
-            content="Visible improvement in skin texture and radiance"
+            title="بشرة أكثر إشراقاً وتوحّداً"
+            content="تحسّن واضح في ملمس البشرة وإشراقها"
             bgColor="#BFE4E4"
           />
           <InfoCard
-            title="Reduction of imperfections"
-            content="Reduction of acne, spots, and enlarged pores"
+            title="تقليل العيوب"
+            content="تقليل حبّ الشباب والبقع والمسامّ المتّسعة"
             bgColor="#A7C7E7"
           />
         </div>
       </Step>
 
-      <Step title="OPTION: LIGHT THERAPY AT THE END OF TREATMENT" colorScheme="quinary" isLast={true}>
+      <Step title="خيار: العلاج بالضوء في نهاية الجلسة" colorScheme="quinary" isLast={true}>
         <div className="grid md:grid-cols-3 gap-6">
           <InfoCard
-            title="Scars and collagen"
-            content="Red light (630-660nm) to further stimulate collagen production"
+            title="الندوب والكولاجين"
+            content="الضوء الأحمر (630-660 نانومتر) لتحفيز إنتاج الكولاجين بشكل أكبر"
             bgColor="#C3B1E1"
           />
           <InfoCard
-            title="Acne"
-            content="Blue light (415-430nm) for its antibacterial properties"
+            title="حبّ الشباب"
+            content="الضوء الأزرق (415-430 نانومتر) لخصائصه المضادّة للبكتيريا"
             bgColor="#BFE4E4"
           />
           <InfoCard
-            title="Pigmentation spots"
-            content="Yellow light (585-595nm) to reduce hyperpigmentation"
+            title="بقع التصبّغ"
+            content="الضوء الأصفر (585-595 نانومتر) لتقليل فرط التصبّغ"
             bgColor="#FFA4B6"
           />
         </div>
